@@ -8,5 +8,6 @@ Each page sets its icon and name, then sends you straight on to the app.
 
 To add one: open the page in Chrome or Safari, tap Share, then Add to Home Screen.
 
-Both pages open the Work Rota & Ledger app at https://claude.ai/artifact/DEQSHvutLuVkfj6yS8TJif (from 23 Nov 2026).
-The view page only works for someone the app has been shared with.
+`asim/` opens the app at https://drolnstone.github.io/dutyboard-home/app/ (`app/` in this project).
+`view/` opens the read-only view link for the shared rota; it asks for the rota code.
+The older claude.ai app is no longer used.
